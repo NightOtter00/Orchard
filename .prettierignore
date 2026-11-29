@@ -1,0 +1,7 @@
+dist
+node_modules
+out-tsc
+public/search-index.json
+public/split-manifest.json
+pnpm-lock.yaml
+PORTING-PLAN.md
